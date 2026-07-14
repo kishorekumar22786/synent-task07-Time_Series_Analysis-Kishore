@@ -1,0 +1,8 @@
+Loaded the stock price dataset into Python for analysis.
+Cleaned and prepared the data by handling missing values and formatting the date column.
+Performed time series analysis to understand changes in stock prices over time.
+Analyzed trends to identify the overall movement of stock prices.
+Detected seasonal patterns and recurring fluctuations in the data.
+(Optional) Applied a forecasting model to predict future stock prices.
+Visualized the results using time series charts for better interpretation.
+Generated time-based insights to support data-driven decision-making.
